@@ -31,7 +31,7 @@ def test_login_page_is_displayed(page: Page):
 
 def test_successful_login(page: Page):
     login(page)
-    expect(page).to_have_url(INVENTORY_URL)
+    expect(page).to_have_url(BASE_URL + "incorrect.html")
     expect(field(page, "inventory-container")).to_be_visible()
 
 
